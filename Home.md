@@ -21,6 +21,7 @@ This is the index of the applications/programs/documentation currently available
 |-|-|-|-|
 |Student Account Pending Transactions|API Collection|API collection to fetch student account pending transaction details.|https://github.com/anthology-developer-hub/Student-Student_Account_Pending_Transactions|
 |Get Student Course Details|API Collection|API collection to fetch particular student Course details.|https://github.com/anthology-developer-hub/Student-Get_Student_Course_Details|
+|CreditCard APIs|API collection|Collection of APIs related to student product. It provides endpoints for accessing and managing student credit cards, bank accounts, credit card types, and other credit card related resources.|https://github.com/anthology-developer-hub/Student-CreditCard_APIs|
 
 ### Reach
 
